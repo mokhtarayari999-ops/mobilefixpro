@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>MobileFix Pro</title>
+<style>
+*{box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+body{margin:0;background:#0B0E14;color:#F1F5F9;padding-bottom:85px}
+.top{background:#080A0F;padding:15px 16px;border-bottom:1px solid #1E2532;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.top h1{margin:0;font-size:18px;color:#00E676}.top span{font-size:11px;background:#00E67622;color:#00E676;padding:3px 8px;border-radius:6px;font-weight:700}
+.box{padding:16px}.ttl{font-size:20px;font-weight:700;margin-bottom:4px}.sub{font-size:13px;color:#94A3B8;margin-bottom:14px}
+.crd{background:#131822;padding:15px;border-radius:12px;margin-bottom:12px;border:1px solid #222B3A}
+.m-crd{display:flex;justify-content:space-between;align-items:center;cursor:pointer;border-left:4px solid #00E676;font-weight:700}
+.s-crd{border-left:4px solid #00E676}.bdg{background:#00E67622;color:#00E676;padding:3px 10px;border-radius:6px;font-size:11px;font-weight:700;display:inline-block;margin-bottom:6px}
+.act{color:#FBBF24;font-size:14px;margin:6px 0;font-weight:600}.rd{background:#0B0E14;padding:10px;border-radius:8px;margin-top:8px;font-size:13px;line-height:1.5;border:1px solid #1E2532}
+.rv{color:#38BDF8;font-weight:700;display:block;margin-bottom:3px}
+input{width:100%;background:#131822;color:#fff;padding:12px;border-radius:10px;border:1px solid #2B3548;margin-bottom:12px;font-size:15px}
+.btn{width:100%;background:linear-gradient(135deg,#00E676,#00B0FF);color:#05070A;border:none;padding:13px;border-radius:10px;font-size:15px;font-weight:800;cursor:pointer;margin-bottom:10px}
+.btn2{background:#222B3A;color:#F87171}.row{display:flex;gap:6px;margin-bottom:12px}
+.t-btn{flex:1;background:#131822;color:#cbd5e1;border:1px solid #2B3548;padding:10px 4px;border-radius:8px;font-size:12px;font-weight:700}
+.t-btn.on{background:#00E676;color:#05070A;border-color:#00E676}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#080A0F;border-top:1px solid #1E2532;display:flex;padding:10px 0;z-index:99}
+.ni{flex:1;text-align:center;color:#64748B;font-size:11px;cursor:pointer;font-weight:600}.ni.on{color:#00E676}.nic{font-size:19px;display:block;margin-bottom:2px}
+.code-box{display:flex;justify-content:space-between;align-items:center;background:#131822;padding:10px 12px;border-radius:8px;margin-top:6px;font-family:monospace;font-size:14px;color:#00E676;border:1px solid #222B3A}
+</style>
+</head>
+<body>
+<div class="top"><h1>MOBILEFIX PRO ⚡</h1><span>HARDWARE LAB</span></div>
+<div id="main" class="box"></div>
+<div class="nav">
+  <div class="ni on" onclick="tab('w',this)"><span class="nic">⚡</span>Diagnose</div>
+  <div class="ni" onclick="tab('f',this)"><span class="nic">🔧</span>Faults DB</div>
+  <div class="ni" onclick="tab('m',this)"><span class="nic">📊</span>Meter Lab</div>
+  <div class="ni" onclick="tab('s',this)"><span class="nic">📐</span>Schematics</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
